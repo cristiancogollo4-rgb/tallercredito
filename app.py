@@ -14,7 +14,7 @@ def load_resources():
     model = tf.keras.models.load_model('modelo_credito.keras')
     # Carga el escalador y la lista de columnas (debes haberlos guardado en el entrenamiento)
     scaler = joblib.load('scaler.pkl') 
-    features = joblib.load('columnas.pkl') 
+    features = joblib.load('features.pkl') 
     return model, scaler, features
 
 try:
